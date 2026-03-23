@@ -1,4 +1,4 @@
-# caiyun-weather
+# caiyun-weather-skill
 
 一个给 OpenClaw 用的彩云天气 skill，支持：
 
@@ -65,13 +65,8 @@ python scripts/query.py --env .env
 ## 特点
 
 - 风向与风力等级按彩云天气官方文档对齐
-- `.env` 不应提交到仓库
-- 适合在 OpenClaw 中作为默认天气查询 skill 使用
-
-## 安全
-
-- 仓库只包含 `.env.example`，不包含真实密钥
-- 使用前请自行申请并填写彩云天气 API Token
+- 支持默认地点与指定地点两种查询方式
+- 适合在 OpenClaw 中作为天气查询 skill 使用
 
 ## License
 
